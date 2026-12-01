@@ -1,0 +1,14 @@
+<article class="req">
+  <div class="cover {{coverClass}}"><span class="cover-title">{{bookTitle}}</span></div>
+  <div class="req-main">
+    <div class="book-meta"><span class="pill {{statusClass}}">{{statusLabel}}</span> <span>{{mode}}</span> <span>&middot; updated {{updated}}</span></div>
+    <h3><a href="/book?id={{bookId}}">{{bookTitle}}</a></h3>
+    <div class="small">{{direction}} <a href="/seller?roll={{otherRoll}}">{{otherName}}</a></div>
+    {{{offer}}}
+    <ol class="tracker">{{{tracker}}}</ol>
+  </div>
+  <div class="req-actions">
+    {{{buttons}}}
+  </div>
+  {{{rateForm}}}
+</article>

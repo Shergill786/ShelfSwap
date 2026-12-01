@@ -1,0 +1,62 @@
+<div class="wrap page-head">
+  <h1>List a book</h1>
+  <p class="muted">It shows up in search straight away. You decide who gets it.</p>
+</div>
+
+<div class="wrap form-page">
+  <form class="form-card" method="post" action="/sell">
+    <div class="field">
+      <label for="t">Book title</label>
+      <input id="t" name="title" required maxlength="120" placeholder="e.g. Operating System Concepts">
+    </div>
+    <div class="form-row">
+      <div class="field">
+        <label for="a">Author</label>
+        <input id="a" name="author" required maxlength="80" placeholder="e.g. Silberschatz, Galvin">
+      </div>
+      <div class="field">
+        <label for="s">Subject</label>
+        <input id="s" name="subject" required maxlength="60" list="subjects" placeholder="e.g. Operating Systems">
+        <datalist id="subjects">{{{subjectOptions}}}</datalist>
+      </div>
+    </div>
+    <div class="form-row">
+      <div class="field">
+        <label for="sem">Semester</label>
+        <select id="sem" name="semester">{{{semesterOptions}}}</select>
+      </div>
+      <div class="field">
+        <label for="c">Condition</label>
+        <select id="c" name="condition">{{{conditionOptions}}}</select>
+      </div>
+    </div>
+    <div class="field">
+      <label for="ty">Offer it as</label>
+      <select id="ty" name="type">{{{typeOptions}}}</select>
+    </div>
+    <div class="form-row">
+      <div class="field">
+        <label for="p">Price (Rs)</label>
+        <input id="p" name="price" type="number" min="1" max="10000" step="1" placeholder="250">
+        <span class="hint">Needed for sale. Leave empty for swap only.</span>
+      </div>
+      <div class="field">
+        <label for="w">Book you want in return</label>
+        <input id="w" name="wants" maxlength="120" placeholder="Any book">
+        <span class="hint">For swaps. Leave empty to accept any book.</span>
+      </div>
+    </div>
+    <div><button class="big" type="submit">Publish listing</button></div>
+  </form>
+
+  <aside class="aside-card">
+    <h3>Pricing tip</h3>
+    <ul class="small">
+      <li>Like new: about 60% of the printed price</li>
+      <li>Good: about 45%</li>
+      <li>Fair: about 30%</li>
+      <li>Heavily marked: 20% or a swap</li>
+    </ul>
+    <p class="small muted">Highlighted notes are often a plus for juniors. Mention them in the condition.</p>
+  </aside>
+</div>

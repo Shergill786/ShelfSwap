@@ -1,0 +1,45 @@
+<div class="wrap">
+  <p class="small" style="margin-top:20px"><a href="/browse">Browse</a> / <a href="/browse?subject={{subjectUrl}}">{{subject}}</a> / {{title}}</p>
+</div>
+
+<div class="wrap detail">
+  <div class="cover {{coverClass}}">
+    <span class="cover-sub">{{subject}}</span>
+    <span class="cover-sem">Sem {{semester}}</span>
+    <span class="cover-title">{{title}}</span>
+    <span class="cover-author">{{author}}</span>
+  </div>
+
+  <div class="detail-info">
+    <div>
+      <div class="book-meta">{{{typeTag}}} <span>Listed {{listed}}</span></div>
+      <h1 style="margin-top:8px">{{title}}</h1>
+      <p class="muted" style="margin-top:6px">by {{author}}</p>
+    </div>
+
+    <div class="price" style="font-size:1.8rem">{{offer}}</div>
+    {{{availability}}}
+
+    <div class="facts">
+      <div class="fact"><b>Subject</b>{{subject}}</div>
+      <div class="fact"><b>Semester</b>{{semester}}</div>
+      <div class="fact"><b>Condition</b>{{condition}}</div>
+      <div class="fact"><b>Wants in return</b>{{wants}}</div>
+    </div>
+
+    <div class="panel">
+      <span class="label">Seller</span>
+      <div class="seller-mini">
+        <span class="avatar">{{sellerInitials}}</span>
+        <div>
+          <a href="/seller?roll={{sellerRoll}}"><strong>{{sellerName}}</strong></a>
+          <div class="small">{{{sellerStars}}} &middot; {{sellerTrades}} exchanges</div>
+        </div>
+      </div>
+    </div>
+
+    {{{actionArea}}}
+  </div>
+</div>
+
+{{{related}}}

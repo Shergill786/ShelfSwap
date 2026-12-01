@@ -1,0 +1,81 @@
+id,title,author,subject,semester,condition,type,price,wants,seller,available,createdAt
+1,Higher Engineering Mathematics,B.S. Grewal,Engineering Maths,1,Good,SALE,350.0,,ARJUN2205,true,1793257200000
+2,Engineering Physics,"H.K. Malik, A.K. Singh",Engineering Physics,1,Like new,SALE,240.0,,MEERA2208,true,1792724400000
+3,Let Us C,Yashavant Kanetkar,C Programming,1,Good,BOTH,150.0,Programming in ANSI C,RIYA2301,true,1793343600000
+4,Programming in ANSI C,E. Balagurusamy,C Programming,1,Fair,SALE,180.0,,SANA2104,true,1792810800000
+5,Basic Electrical Engineering,"D.P. Kothari, I.J. Nagrath",Basic Electrical,1,Good,SALE,260.0,,ROHAN2007,true,1793430000000
+6,Engineering Chemistry,Jain and Jain,Engineering Chemistry,1,Heavily marked,EXCHANGE,0.0,Any Sem 2 book,ANANYA2010,true,1792897200000
+7,Engineering Drawing,N.D. Bhatt,Engineering Drawing,1,Good,SALE,280.0,,KABIR2203,true,1793516400000
+8,Communication Skills,"Sanjay Kumar, Pushp Lata",Communication Skills,1,Like new,SALE,190.0,,PRIYA2106,true,1792983600000
+9,Engineering Mechanics,R.S. Khurmi,Engineering Mechanics,1,Fair,BOTH,170.0,Engineering Drawing,VIKRAM2109,true,1793602800000
+10,Basic Electronics,Debashis De,Basic Electronics,1,Good,SALE,210.0,,AMAN2302,true,1793070000000
+11,Advanced Engineering Mathematics,Erwin Kreyszig,Engineering Maths,2,Good,SALE,520.0,,PRIYA2106,true,1793689200000
+12,Object Oriented Programming with C++,E. Balagurusamy,C++ Programming,2,Like new,SALE,290.0,,VIKRAM2109,true,1793156400000
+13,Digital Design,M. Morris Mano,Digital Electronics,2,Good,BOTH,310.0,Computer System Architecture,AMAN2302,true,1793775600000
+14,Electronic Devices and Circuit Theory,Robert Boylestad,Basic Electronics,2,Fair,SALE,330.0,,ARJUN2205,true,1793242800000
+15,Environmental Studies,Erach Bharucha,Environmental Studies,2,Good,EXCHANGE,0.0,Any book,MEERA2208,true,1792710000000
+16,Python Programming,Reema Thareja,Python Programming,2,Like new,SALE,270.0,,RIYA2301,true,1793329200000
+17,Discrete Mathematics and Its Applications,Kenneth Rosen,Discrete Maths,2,Good,SALE,450.0,,SANA2104,true,1792796400000
+18,Probability and Statistics for Engineers,Miller and Freund,Probability & Statistics,2,Heavily marked,SALE,160.0,,ROHAN2007,true,1793415600000
+19,Technical Communication,"Meenakshi Raman, Sangeeta Sharma",Communication Skills,2,Good,BOTH,150.0,Any Sem 3 book,ANANYA2010,true,1792882800000
+20,Workshop Technology Vol. 1,Hajra Choudhury,Workshop Practice,2,Fair,SALE,140.0,,KABIR2203,true,1793502000000
+21,Data Structures Using C,Reema Thareja,Data Structures,3,Good,BOTH,250.0,Operating System Concepts,ROHAN2007,true,1792969200000
+22,Fundamentals of Data Structures in C,"Horowitz, Sahni",Data Structures,3,Like new,SALE,320.0,,ANANYA2010,true,1793588400000
+23,Java: The Complete Reference,Herbert Schildt,Java Programming,3,Good,BOTH,400.0,Database System Concepts,KABIR2203,true,1793055600000
+24,Head First Java,"Kathy Sierra, Bert Bates",Java Programming,3,Like new,SALE,380.0,,PRIYA2106,true,1793674800000
+25,Data Structures and Algorithms in Java,Robert Lafore,Data Structures,3,Good,SALE,350.0,,VIKRAM2109,true,1793142000000
+26,Effective Java,Joshua Bloch,Java Programming,3,Like new,SALE,450.0,,AMAN2302,true,1793761200000
+27,Computer System Architecture,M. Morris Mano,Computer Organization,3,Heavily marked,BOTH,220.0,Digital Design,ARJUN2205,true,1793228400000
+28,Computer Organization and Design,"Patterson, Hennessy",Computer Organization,3,Good,SALE,480.0,,MEERA2208,true,1792695600000
+29,Discrete Mathematics (Schaum's Outline),Seymour Lipschutz,Discrete Maths,3,Fair,SALE,180.0,,RIYA2301,true,1793314800000
+30,Graph Theory with Applications,Narsingh Deo,Discrete Maths,3,Good,EXCHANGE,0.0,Any Sem 4 book,SANA2104,true,1792782000000
+31,Operating System Concepts,"Silberschatz, Galvin, Gagne",Operating Systems,4,Like new,SALE,420.0,,MEERA2208,true,1793401200000
+32,Modern Operating Systems,Andrew Tanenbaum,Operating Systems,4,Good,BOTH,390.0,Computer Networks,RIYA2301,true,1792868400000
+33,Database System Concepts,"Korth, Silberschatz",DBMS,4,Good,SALE,380.0,,SANA2104,true,1793487600000
+34,Fundamentals of Database Systems,"Elmasri, Navathe",DBMS,4,Fair,SALE,300.0,,ROHAN2007,true,1792954800000
+35,Learning SQL,Alan Beaulieu,DBMS,4,Like new,SALE,260.0,,ANANYA2010,true,1793574000000
+36,Introduction to Algorithms,"Cormen, Leiserson, Rivest, Stein",Algorithms,4,Like new,SALE,650.0,,KABIR2203,true,1793041200000
+37,Fundamentals of Computer Algorithms,"Horowitz, Sahni, Rajasekaran",Algorithms,4,Good,BOTH,280.0,Introduction to Algorithms,PRIYA2106,true,1793660400000
+38,Introduction to the Theory of Computation,Michael Sipser,Theory of Computation,4,Good,SALE,420.0,,VIKRAM2109,true,1793127600000
+39,Introduction to Automata Theory,"Hopcroft, Motwani, Ullman",Theory of Computation,4,Heavily marked,EXCHANGE,0.0,Compilers,AMAN2302,true,1793746800000
+40,Microprocessor Architecture with the 8085,Ramesh Gaonkar,Microprocessors,4,Fair,SALE,230.0,,ARJUN2205,true,1793214000000
+41,Computer Networks,Andrew Tanenbaum,Computer Networks,5,Good,BOTH,350.0,Compiler Design,VIKRAM2109,true,1792681200000
+42,Data Communications and Networking,Behrouz Forouzan,Computer Networks,5,Like new,SALE,440.0,,AMAN2302,true,1793300400000
+43,Computer Networking: A Top-Down Approach,"Kurose, Ross",Computer Networks,5,Good,SALE,470.0,,ARJUN2205,true,1792767600000
+44,"Compilers: Principles, Techniques and Tools","Aho, Lam, Sethi, Ullman",Compiler Design,5,Good,BOTH,420.0,Any Sem 6 book,MEERA2208,true,1793386800000
+45,Software Engineering: A Practitioner's Approach,Roger Pressman,Software Engineering,5,Good,SALE,320.0,,RIYA2301,true,1792854000000
+46,Software Engineering,Ian Sommerville,Software Engineering,5,Fair,SALE,280.0,,SANA2104,true,1793473200000
+47,Artificial Intelligence: A Modern Approach,"Stuart Russell, Peter Norvig",Artificial Intelligence,5,Like new,SALE,690.0,,ROHAN2007,true,1792940400000
+48,Web Technologies,Uttam K. Roy,Web Technologies,5,Good,EXCHANGE,0.0,Any book,ANANYA2010,true,1793559600000
+49,The Unified Modeling Language User Guide,Grady Booch,Object Oriented Design,5,Good,SALE,300.0,,KABIR2203,true,1793026800000
+50,Machine Learning,Tom Mitchell,Machine Learning,5,Heavily marked,BOTH,250.0,Hands-On Machine Learning,PRIYA2106,true,1793646000000
+51,Cryptography and Network Security,William Stallings,Information Security,6,Good,SALE,430.0,,ANANYA2010,true,1793113200000
+52,Hands-On Machine Learning,Aurelien Geron,Machine Learning,6,Like new,SALE,750.0,,KABIR2203,true,1793732400000
+53,"Computer Graphics, C Version","Donald Hearn, Pauline Baker",Computer Graphics,6,Fair,SALE,240.0,,PRIYA2106,true,1793199600000
+54,Distributed Systems,"Andrew Tanenbaum, Maarten van Steen",Distributed Systems,6,Good,BOTH,380.0,Cloud Computing,VIKRAM2109,true,1792666800000
+55,Data Mining: Concepts and Techniques,"Jiawei Han, Micheline Kamber",Data Mining,6,Good,SALE,460.0,,AMAN2302,true,1793286000000
+56,Cloud Computing: Principles and Paradigms,Rajkumar Buyya,Cloud Computing,6,Like new,SALE,520.0,,ARJUN2205,true,1792753200000
+57,Digital Image Processing,"Rafael Gonzalez, Richard Woods",Image Processing,6,Good,SALE,480.0,,MEERA2208,true,1793372400000
+58,Mobile Computing,Asoke K. Talukder,Mobile Computing,6,Heavily marked,EXCHANGE,0.0,Any Sem 7 book,RIYA2301,true,1792839600000
+59,Internet of Things,Raj Kamal,Internet of Things,6,Good,SALE,290.0,,SANA2104,true,1793458800000
+60,Compiler Design,O.G. Kakde,Compiler Design,6,Fair,BOTH,160.0,Any book,ROHAN2007,true,1792926000000
+61,Deep Learning,"Ian Goodfellow, Yoshua Bengio, Aaron Courville",Deep Learning,7,Like new,SALE,850.0,,RIYA2301,true,1793545200000
+62,Big Data Analytics,"Seema Acharya, Subhashini Chellappan",Big Data,7,Good,SALE,330.0,,SANA2104,true,1793012400000
+63,Speech and Language Processing,"Daniel Jurafsky, James Martin",Natural Language Processing,7,Good,BOTH,600.0,Deep Learning,ROHAN2007,true,1793631600000
+64,Pattern Recognition and Machine Learning,Christopher Bishop,Machine Learning,7,Like new,SALE,720.0,,ANANYA2010,true,1793098800000
+65,Introduction to Information Retrieval,"Manning, Raghavan, Schutze",Information Retrieval,7,Good,SALE,410.0,,KABIR2203,true,1793718000000
+66,Software Project Management,"Bob Hughes, Mike Cotterell",Project Management,7,Fair,EXCHANGE,0.0,Any Sem 8 book,PRIYA2106,true,1793185200000
+67,Clean Code,Robert C. Martin,Software Engineering,7,Like new,SALE,480.0,,VIKRAM2109,true,1792652400000
+68,Design Patterns,"Gamma, Helm, Johnson, Vlissides",Object Oriented Design,7,Good,SALE,520.0,,AMAN2302,true,1793271600000
+69,Blockchain Basics,Daniel Drescher,Blockchain,7,Good,BOTH,300.0,Any book,ARJUN2205,true,1792738800000
+70,Hadoop: The Definitive Guide,Tom White,Big Data,7,Heavily marked,SALE,250.0,,MEERA2208,true,1793358000000
+71,Cracking the Coding Interview,Gayle Laakmann McDowell,Placement Prep,8,Like new,SALE,520.0,,AMAN2302,true,1792825200000
+72,Quantitative Aptitude,R.S. Aggarwal,Placement Prep,8,Good,SALE,320.0,,ARJUN2205,true,1793444400000
+73,A Modern Approach to Verbal and Non-Verbal Reasoning,R.S. Aggarwal,Placement Prep,8,Fair,BOTH,220.0,Any book,MEERA2208,true,1792911600000
+74,Programming Pearls,Jon Bentley,Algorithms,8,Good,SALE,340.0,,RIYA2301,true,1793530800000
+75,The Pragmatic Programmer,"Andrew Hunt, David Thomas",Software Engineering,8,Like new,SALE,560.0,,SANA2104,true,1792998000000
+76,System Design Interview,Alex Xu,Placement Prep,8,Good,SALE,600.0,,ROHAN2007,true,1793617200000
+77,Elements of Programming Interviews in Java,"Aziz, Lee, Prakash",Placement Prep,8,Good,BOTH,580.0,Cracking the Coding Interview,ANANYA2010,true,1793084400000
+78,Professional Ethics,R. Subramanian,Professional Ethics,8,Good,EXCHANGE,0.0,Any book,KABIR2203,true,1793703600000
+79,Entrepreneurship Development,S.S. Khanka,Entrepreneurship,8,Fair,SALE,190.0,,PRIYA2106,true,1793170800000
+80,Principles of Management,"P.C. Tripathi, P.N. Reddy",Management,8,Heavily marked,SALE,150.0,,VIKRAM2109,true,1793790000000

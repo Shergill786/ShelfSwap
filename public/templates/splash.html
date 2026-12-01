@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"{{{themeAttr}}}>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- No JavaScript: the browser opens the next page by itself after 3 seconds -->
+  <meta http-equiv="refresh" content="3; url={{next}}">
+  <title>Loading | ShelfSwap</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Public+Sans:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body class="splash">
+
+<main class="splash-box" aria-live="polite">
+  <div class="splash-shelf" aria-hidden="true">
+    <span class="splash-book c0"></span>
+    <span class="splash-book c4"></span>
+    <span class="splash-book c1"></span>
+    <span class="splash-book c2"></span>
+    <span class="splash-book c3"></span>
+  </div>
+
+  <div class="splash-brand">
+    <span class="logo-mark">SS</span>
+    <span>ShelfSwap</span>
+  </div>
+  <p class="splash-tag">Student book exchange</p>
+
+  <div class="splash-bar" role="progressbar" aria-label="Loading"><span></span></div>
+  <p class="splash-status">Loading your bookshelf: {{books}} books from {{students}} students</p>
+
+  <a class="splash-skip" href="{{next}}">Continue</a>
+</main>
+
+</body>
+</html>

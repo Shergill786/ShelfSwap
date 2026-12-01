@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en"{{{themeAttr}}}>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Create account | ShelfSwap</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Public+Sans:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body class="auth-page">
+
+<main class="wrap auth-wrap">
+  {{{messages}}}
+
+  <div class="auth">
+    <div class="auth-side">
+      <div class="logo logo-light">
+        <span class="logo-mark">SS</span>
+        <span>ShelfSwap<small>Student book exchange</small></span>
+      </div>
+      <h1>Your seniors' books are waiting.</h1>
+      <p>Sell or swap the textbooks you are done with, and find the ones you need for next semester.</p>
+      <ul class="auth-points">
+        <li>{{books}} books listed for semesters 1 to 8</li>
+        <li>Send requests and track every exchange</li>
+        <li>Rate sellers after you get the book</li>
+      </ul>
+    </div>
+
+    <form method="post" action="/register">
+      <div>
+        <h2>Create an account</h2>
+        <p class="muted small" style="margin-top:6px">Already have one? <a href="/login">Log in</a></p>
+      </div>
+      <div class="field">
+        <label for="roll">Roll number</label>
+        <input id="roll" name="roll" value="{{roll}}" required maxlength="15" autocomplete="username" placeholder="e.g. 2310991234" autofocus>
+      </div>
+      <div class="field">
+        <label for="name">Full name</label>
+        <input id="name" name="name" value="{{name}}" required maxlength="60" autocomplete="name">
+      </div>
+      <div class="form-row">
+        <div class="field">
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" required minlength="{{minLength}}" autocomplete="new-password">
+          <span class="hint">At least {{minLength}} characters</span>
+        </div>
+        <div class="field">
+          <label for="confirm">Confirm password</label>
+          <input id="confirm" name="confirm" type="password" required minlength="{{minLength}}" autocomplete="new-password">
+        </div>
+      </div>
+      <button class="big block" type="submit">Create account</button>
+    </form>
+  </div>
+</main>
+
+</body>
+</html>

@@ -1,0 +1,94 @@
+<section class="dash-head">
+  <div class="wrap dash-head-inner">
+    <div class="dash-hello">
+      <span class="label">{{today}}</span>
+      <h1>{{greeting}}, <span class="mark">{{firstName}}</span></h1>
+      <p class="muted">{{{rating}}} &middot; {{trades}} exchanges completed</p>
+    </div>
+    <div class="dash-actions">
+      <a class="btn big" href="/sell">+ List a book</a>
+      <a class="btn ghost big" href="/browse">Browse books</a>
+    </div>
+  </div>
+  <div class="wrap">
+    <form class="hero-search dash-search" method="get" action="/browse">
+      <input id="dq" name="title" aria-label="Search books" placeholder="Search 'Data Structures', 'Galvin', 'DBMS'...">
+      <button class="big" type="submit">Search</button>
+    </form>
+  </div>
+</section>
+
+<section class="wrap">
+  <div class="dash-stats">
+    <a class="dash-tile {{waitingClass}}" href="/requests">
+      <span class="label">Waiting for your answer</span>
+      <strong>{{waitingCount}}</strong>
+      <span class="muted small">requests for your books</span>
+    </a>
+    <a class="dash-tile" href="/requests?tab=outgoing">
+      <span class="label">Your requests</span>
+      <strong>{{activeOutCount}}</strong>
+      <span class="muted small">still in progress</span>
+    </a>
+    <a class="dash-tile" href="/seller?roll={{roll}}">
+      <span class="label">Your listings</span>
+      <strong>{{listingCount}}</strong>
+      <span class="muted small">books available</span>
+    </a>
+    <a class="dash-tile" href="/wishlist">
+      <span class="label">Wishlist</span>
+      <strong>{{wishCount}}</strong>
+      <span class="muted small">books saved</span>
+    </a>
+  </div>
+</section>
+
+<section class="wrap section dash-cols">
+  <div class="panel">
+    <div class="section-head" style="margin:0">
+      <h2>Needs your answer</h2>
+      <a href="/requests">All requests</a>
+    </div>
+    <div class="dash-list">
+      {{{waitingList}}}
+    </div>
+  </div>
+
+  <div class="panel">
+    <div class="section-head" style="margin:0">
+      <h2>Your exchanges</h2>
+      <a href="/requests?tab=outgoing">Track all</a>
+    </div>
+    <div class="dash-list">
+      {{{exchangeList}}}
+    </div>
+  </div>
+</section>
+
+<section class="wrap section" style="padding-top:0">
+  <div class="section-head">
+    <h2>Browse by semester</h2>
+    <a href="/browse">See all {{available}} books</a>
+  </div>
+  <div class="sem-grid">{{{semesterTiles}}}</div>
+</section>
+
+<section class="wrap section" style="padding-top:0">
+  <div class="section-head">
+    <h2>Just listed by other students</h2>
+    <a href="/browse">Browse all</a>
+  </div>
+  {{{recentBooks}}}
+</section>
+
+{{{subjectSection}}}
+
+<section class="wrap section" style="padding-top:0">
+  <div class="band">
+    <div>
+      <h2>Done with a semester?</h2>
+      <p>Your old books are someone's next semester. Listing takes under a minute. See who sells best on <a href="/sellers" style="color:inherit">Top sellers</a>.</p>
+    </div>
+    <a class="btn highlight big" href="/sell">List a book</a>
+  </div>
+</section>

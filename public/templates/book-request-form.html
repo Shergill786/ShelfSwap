@@ -1,0 +1,16 @@
+<form class="panel" method="post" action="/request">
+  <h2>Request this book</h2>
+  <input type="hidden" name="bookId" value="{{bookId}}">
+  <div class="field">
+    <label for="mode">I want to</label>
+    <select id="mode" name="mode">{{{modeOptions}}}</select>
+  </div>
+  <div class="field">
+    <label for="offer">Message to the seller</label>
+    <textarea id="offer" name="offer" rows="3" maxlength="300" placeholder="For a swap, name the book you will give. You can also suggest a place to meet."></textarea>
+  </div>
+  <div class="row-actions">
+    <button class="big" type="submit">Send request</button>
+    {{{wishButton}}}
+  </div>
+</form>

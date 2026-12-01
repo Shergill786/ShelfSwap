@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en"{{{themeAttr}}}>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{title}} | ShelfSwap</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Public+Sans:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-bar">
+    <a class="logo" href="/dashboard">
+      <span class="logo-mark">SS</span>
+      <span>ShelfSwap<small>Student book exchange</small></span>
+    </a>
+
+    <form class="header-search" method="get" action="/browse" role="search">
+      <input id="q" name="title" aria-label="Search books" value="{{q}}" placeholder="Search books">
+      <button type="submit">Search</button>
+    </form>
+
+    <!-- Mobile menu without JavaScript: the checkbox opens and closes the nav -->
+    <input type="checkbox" id="menu" class="menu-toggle">
+    <label for="menu" class="menu-button">Menu</label>
+
+    <nav class="main-nav" aria-label="Main">
+      <a href="/dashboard" class="{{navDashboard}}">Dashboard</a>
+      <a href="/browse" class="{{navBrowse}}">Browse</a>
+      {{{nav}}}
+      <a class="theme-link" href="/theme?to={{themeNext}}&amp;back={{back}}">{{themeLabel}}</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">{{{messages}}}</div>
+  {{{content}}}
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <a class="logo" href="/dashboard"><span class="logo-mark">SS</span><span>ShelfSwap</span></a>
+      <p class="muted small" style="margin-top:10px;max-width:36ch">Pass on last semester's books to the students who need them next. Sell, swap, rate, repeat.</p>
+    </div>
+    <div>
+      <span class="label">Find books</span>
+      <ul>
+        <li><a href="/browse">All listings</a></li>
+        <li><a href="/browse?sort=price">Cheapest first</a></li>
+        <li><a href="/browse?type=EXCHANGE">Swap only</a></li>
+      </ul>
+    </div>
+    <div>
+      <span class="label">Your account</span>
+      <ul>
+        <li><a href="/sell">List a book</a></li>
+        <li><a href="/requests">Exchange requests</a></li>
+        <li><a href="/wishlist">Wishlist</a></li>
+      </ul>
+    </div>
+    <div>
+      <span class="label">About</span>
+      <ul>
+        <li><a href="/about">How it works</a></li>
+        <li><a href="/about#rules">Exchange rules</a></li>
+        <li><a href="/sellers">Top sellers</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-base">Built with Java, HTML and CSS. No JavaScript.</div>
+</footer>
+
+</body>
+</html>

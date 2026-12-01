@@ -1,0 +1,48 @@
+<div class="wrap page-head">
+  <h1>Browse books</h1>
+  <p class="muted">Filter by subject, semester and author. Only books that are still available are shown.</p>
+</div>
+
+<div class="wrap browse">
+  <form class="filters" method="get" action="/browse">
+    <div class="field">
+      <label for="f-title">Title</label>
+      <input id="f-title" name="title" value="{{title}}" placeholder="Any title">
+    </div>
+    <div class="field">
+      <label for="f-author">Author</label>
+      <input id="f-author" name="author" value="{{author}}" placeholder="e.g. Galvin">
+    </div>
+    <div class="field">
+      <label for="f-subject">Subject</label>
+      <select id="f-subject" name="subject">{{{subjectOptions}}}</select>
+    </div>
+    <div class="field">
+      <label for="f-sem">Semester</label>
+      <select id="f-sem" name="semester">{{{semesterOptions}}}</select>
+    </div>
+    <div class="field">
+      <label for="f-type">Offer type</label>
+      <select id="f-type" name="type">{{{typeOptions}}}</select>
+    </div>
+    <div class="field">
+      <label for="f-sort">Sort by</label>
+      <select id="f-sort" name="sort">{{{sortOptions}}}</select>
+    </div>
+    <button type="submit" class="block">Apply filters</button>
+    <a class="btn ghost block" href="/browse">Clear all</a>
+
+    <div>
+      <span class="label">Available by semester</span>
+      {{{matrixTable}}}
+    </div>
+  </form>
+
+  <section class="results">
+    <div class="results-bar">
+      <strong>{{resultCount}}</strong>
+      <div class="sem-pills">{{{semesterPills}}}</div>
+    </div>
+    {{{results}}}
+  </section>
+</div>

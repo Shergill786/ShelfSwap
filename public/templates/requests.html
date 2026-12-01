@@ -1,0 +1,14 @@
+<div class="wrap page-head">
+  <h1>Exchange requests</h1>
+  <p class="muted">Track every request from first message to completed exchange.</p>
+</div>
+
+<div class="wrap">
+  <nav class="tabs" aria-label="Request lists">
+    <a href="/requests?tab=incoming" class="{{tabIn}}">For my books ({{inCount}})</a>
+    <a href="/requests?tab=outgoing" class="{{tabOut}}">I asked for ({{outCount}})</a>
+  </nav>
+  <div class="req-list">
+    {{{list}}}
+  </div>
+</div>

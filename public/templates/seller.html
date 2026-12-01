@@ -1,0 +1,21 @@
+<div class="wrap profile">
+  <span class="avatar lg">{{initials}}</span>
+  <div style="display:grid;gap:6px">
+    <h1>{{name}}</h1>
+    <div class="profile-stats">
+      <span>{{{stars}}}</span>
+      <span><b>{{trades}}</b> exchanges completed</span>
+      <span><b>{{listingCount}}</b> listings</span>
+    </div>
+  </div>
+</div>
+
+<section class="wrap section" style="padding-top:24px">
+  <div class="section-head"><h2>Listings</h2></div>
+  {{{listings}}}
+</section>
+
+<section class="wrap section" style="padding-top:0">
+  <div class="section-head"><h2>Reviews from buyers</h2></div>
+  {{{reviews}}}
+</section>

@@ -1,0 +1,8 @@
+<div class="panel">
+  <h2>This is your listing</h2>
+  <p class="muted">Requests for this book appear on your <a href="/requests">Requests</a> page. Remove the listing if you no longer have the book.</p>
+  <form method="post" action="/book/remove">
+    <input type="hidden" name="id" value="{{bookId}}">
+    <button class="ghost" type="submit">Remove listing</button>
+  </form>
+</div>

@@ -1,0 +1,18 @@
+<form class="rate-form" method="post" action="/rate">
+  <input type="hidden" name="id" value="{{requestId}}">
+  <div class="field">
+    <label for="st{{requestId}}">Rate {{sellerName}}</label>
+    <select id="st{{requestId}}" name="stars">
+      <option value="5">5 stars, excellent</option>
+      <option value="4">4 stars, good</option>
+      <option value="3">3 stars, okay</option>
+      <option value="2">2 stars, poor</option>
+      <option value="1">1 star, bad</option>
+    </select>
+  </div>
+  <div class="field">
+    <label for="cm{{requestId}}">Comment</label>
+    <input id="cm{{requestId}}" name="comment" maxlength="200" placeholder="Was the book as described? Were they on time?">
+  </div>
+  <button type="submit">Submit rating</button>
+</form>

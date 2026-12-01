@@ -1,0 +1,17 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Run ShelfSwap",
+      "request": "launch",
+      "mainClass": "bookexchange.Main",
+      "cwd": "${workspaceFolder}",
+      "sourcePaths": [
+        "${workspaceFolder}\\src"
+      ],
+      "stopOnEntry": true,
+      "console": "integratedTerminal"
+    }
+  ]
+}
